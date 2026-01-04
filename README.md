@@ -1,7 +1,7 @@
 # GitHub and Hacker News API Analysis
 
 ## Overview
-This project explores real-world data from public APIs using Python, focusing on **understanding API behavior, interpreting data correctly, and communicating insights responsibly**.  
+This chapter (working with APIs ) from Python Crash Course explores real-world data from public APIs using Python, focusing on **understanding API behavior, interpreting data correctly, and communicating insights responsibly**.  
 It works with two different APIs — **GitHub** and **Hacker News** — to analyze popularity, discussion, and community activity through clear visualizations and structured reasoning.
 
 Rather than treating APIs as black boxes, this project emphasizes **how to think about API data**, not just how to fetch it.
@@ -19,7 +19,7 @@ These APIs differ significantly in structure, making them ideal for practicing *
 
 ---
 
-## What This Project Demonstrates
+## What This Chapter Demonstrates
 - Making reliable HTTP requests and validating API responses
 - Inspecting API contracts (status codes, limits, response structure)
 - Parsing nested JSON safely
